@@ -24,5 +24,7 @@ Mas que fique claro, é uma compra totalmente segura.
 > Foi estagiária na startup Fhinck e monitora de Matemática Discreta I na Universidade Presbiteriana Mackenzie.
 > Apaixonada por música, dança, leitura e aventura.
 
-
+**Hugo Amorim Martins**
+> Data Scientist na Nokia, pesquisador na área de grafos e redes profundas e principalmente estudante de Ciências da Computação no Mackenzie.
+> Já trabalhou com desenvolvimento backend e ciência de dados dentro da empresa Axondata anteriormente, e atualmente tem muito interesse em métodos de análise de ondas sonoras e geração e análise de músicas.
 ***
