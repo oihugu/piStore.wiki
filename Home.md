@@ -6,11 +6,14 @@ Onde o usuário digita os dados do seu cartão e a compra é processada imediata
 
 Sendo uma compra totalmente segura
 
+***
 
 ## Modelo de Negócio
 
 
 
+
+***
 
 
 ## Equipe
