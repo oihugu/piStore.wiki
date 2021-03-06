@@ -1,5 +1,5 @@
-# πStore
+## πStore
 
-# Modelo de Negócio
+### Modelo de Negócio
 
-# Equipe
+### Equipe
