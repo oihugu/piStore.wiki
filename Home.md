@@ -19,3 +19,9 @@ Sendo uma compra totalmente segura
 
 
 ## Equipe
+
+***
+
+Maria Laura - Desenvolvedora front-end e estudante de Ciência da Computação. Foi estagiária na startup Fhinck e monitora de Matemática Discreta I na Universidade Presbiteriana Mackenzie. Apaixonada por música, dança, leitura e aventura.
+
+***
