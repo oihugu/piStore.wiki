@@ -32,4 +32,10 @@ Mas que fique claro, é uma compra totalmente segura.
 > Estudante de Ciências da Computação na Universidade Presbiteriana Mackenzie.
 > Inglês avançado (Certificados: FCE e Canadian College of English Language).
 > Gosto muito de jogos online e pretendo fazer pós em jogos digitais.
+
+**Felipe Jimenez Clauzet**
+> Já foi estagiário na empresa Splus Cloud como desenvolvedor.
+> Estudante de Ciências da Computação na Universidade Presbiteriana Mackenzie.
+> Durante o tempo livre gosto principalmente de jogos online e leitura.
+
 ***
