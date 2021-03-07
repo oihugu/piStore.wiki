@@ -27,4 +27,9 @@ Mas que fique claro, é uma compra totalmente segura.
 **Hugo Amorim Martins**
 > Data Scientist na Nokia, pesquisador na área de grafos e redes profundas e principalmente estudante de Ciências da Computação no Mackenzie.
 > Já trabalhou com desenvolvimento backend e ciência de dados dentro da empresa Axondata anteriormente, e atualmente tem muito interesse em métodos de análise de ondas sonoras e geração e análise de músicas.
+
+**Nathan Campos Ribeiro da Silva**
+> Estudante de Ciências da Computação na Universidade Presbiteriana Mackenzie.
+> Inglês avançado (Certificados: FCE e Canadian College of English Language).
+> Gosto muito de jogos online e pretendo fazer pós em jogos digitais.
 ***
