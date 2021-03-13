@@ -43,5 +43,5 @@ Fluxo no PowerPoint? Fluxograma, Diagrama de Atividades, BPMN?
 
 
 ***
-![](https://i.imgur.com/GDcFCgL.png)
+![](https://i.imgur.com/mLcYhqc.png)
 
