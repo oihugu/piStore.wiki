@@ -8,21 +8,21 @@
 - Solicitar suporte no chat
 
 2- Vendedor
-- criar/alterar cadastro
-- anunciar um produto
-- verificar saldo
-- adicionar método de retirada
+- Criar/alterar cadastro
+- Anunciar um produto
+- Verificar saldo
+- Adicionar método de retirada
 
 3- Funcionário de Marketing
-- cadastrar promoções e cupons
-- engajar os anúncios dos usuários πStore++
+- Cadastrar promoções e cupons
+- Engajar os anúncios dos usuários πStore++
 
 4- Funcionário de Suporte
-- reportar bugs
-- responder o chat de suporte
+- Reportar bugs
+- Responder o chat de suporte
 
 5- Funcionário de TI
-- resolver bugs
+- Resolver bugs
 
 
 4) Identifique as informações de entrada e saída de cada atividade de negócio
