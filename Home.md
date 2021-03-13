@@ -27,7 +27,9 @@ Além disso, o nosso plano de assinatura πStore++ possui os recursos de present
 - verificar saldo
 - adicionar método de retirada
 
-3- Funcionário
+3- Funcionário de Marketing
+
+
 
 2) Definir as fronteiras do negócio a ser modelado.
 
