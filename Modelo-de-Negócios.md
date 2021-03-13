@@ -39,7 +39,7 @@ Faça um modelo que represente o Fluxo das Atividades de Negócio entre os envol
 
 Você conhece algum diagrama que te ajude a fazer isso?
 
-Fluxo no PowerPoint? Fluxograma, Diagrama de Atividades, BPMN?
+Fluxo no PowerPoint? Fluxograma, Diagrama de Atividades, BPMN?![](C:\Users\felip\Desktop)
 
 
 ***
