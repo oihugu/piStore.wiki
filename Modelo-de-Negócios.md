@@ -1,11 +1,11 @@
 ## Modelo de Negócio
 
 1- Comprador
-- criar/alterar cadastro
-- procurar produtos
-- comprar produtos
-- adicionar método de pagamento
-- solicitar suporte no chat
+- Criar/alterar cadastro
+- Procurar produtos
+- Comprar produtos
+- Adicionar método de pagamento
+- Solicitar suporte no chat
 
 2- Vendedor
 - criar/alterar cadastro
