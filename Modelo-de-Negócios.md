@@ -1,4 +1,8 @@
-## Contexto 
+## Contexto
+
+Em 2020, o mundo virou de ponta cabeça com a chegada da pandemia no mundo todo, e com isso, o aumento de consumidores de jogos digitais cresceu exponencialmente por conta da necessidade do entretenimento durante a quarentena.
+
+Nossa plataforma teve um grande aumento de usuários durante o mês de Abril do ano de 2020, o que fez nós contratarmos mais funcionários e aumentar a receita da empresa.
 
 ## Modelo de Negócio
 
