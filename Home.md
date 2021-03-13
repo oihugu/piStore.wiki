@@ -8,11 +8,26 @@ Com uma plataforma rápida, segura e eficaz, a πStore facilita a compra e venda
 
 Milhares de lançamentos semanais de gênero como RPG, Ação, Aventura, dentre outros que estão disponíveis na nossa plataforma.
 
-Além disso, o nosso plano de assinatura πStore++ possui os recursos de presentear um colega seu com o nosso Gift Card e também vender os seus jogos com a assinatura que disponibilizamos por R$ 29,90, onde o usuário poderá anunciar os seus jogos autorais ou revender aqueles que ele não joga mais sem nenhuma taxa adicional.
+Além disso, o nosso plano de assinatura πStore++ possui os recursos de presentear seus colegas com Gift Cards, obter promoções e a nossa mais nova feature que lançamos mês passado de possibilitarmos que os clientes vendam jogos de direitos autorais e que também revendam jogos sem pagar nenhuma taxa, ganhando uma porcentagem maior que usuários padrão. Tudo isso por apenas R$ 49,90 mensais.
 
 ***
 
 ## Modelo de Negócio
+
+1- Comprador
+- criar/alterar cadastro
+- procurar produtos
+- comprar produtos
+- adicionar método de pagamento
+
+
+2- Vendedor
+- criar/alterar cadastro
+- anunciar um produto
+- verificar saldo
+- adicionar método de retirada
+
+3- Funcionário
 
 2) Definir as fronteiras do negócio a ser modelado.
 
