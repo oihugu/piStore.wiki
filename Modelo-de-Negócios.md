@@ -35,4 +35,4 @@ Nossa plataforma teve um grande aumento de número de usuários durante o mês d
 
 ***
 ![](https://i.imgur.com/GNZcEXC.png)
-
+![](https://i.imgur.com/zpaLaHl.png)
