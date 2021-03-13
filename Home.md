@@ -2,14 +2,34 @@
 
 ***
 
-πStore é uma plataforma online que disponibiliza a compra de jogos, onde o usuário digita os dados do seu cartão e a compra é processada imediatamente.
-Mas que fique claro, é uma compra totalmente segura.
+πStore foi fundada em 1999 por amantes de jogos com o objetivo de revolucionar o mercado de venda de jogos digitais.
+
+Com uma plataforma rápida, segura e eficaz, a πStore facilita a compra e venda de jogos online com um preço mais acessível democratizando o mercado gamer.
+
+Milhares de lançamentos semanais de gênero como RPG, Ação, Aventura, dentre outros que estão disponíveis na nossa plataforma.
+
+Além disso, o nosso plano de assinatura πStore++ possui os recursos de presentear um colega seu com o nosso Gift Card e também vender os seus jogos com a assinatura que disponibilizamos por R$ 29,90, onde o usuário poderá anunciar os seus jogos autorais ou revender aqueles que ele não joga mais sem nenhuma taxa adicional.
 
 ***
 
 ## Modelo de Negócio
 
+2) Definir as fronteiras do negócio a ser modelado.
 
+Definir quem e o quê pode ter interação com o negócio
+
+- Consumidor, Empresa terceira que vende o jogo 
+
+3) Liste as atividades de negócio
+
+Faça uma lista das atividades de negócio que cada elemento participa
+4) Identifique as informações de entrada e saída de cada atividade de negócio
+
+Faça um modelo que represente o Fluxo das Atividades de Negócio entre os envolvidos
+
+Você conhece algum diagrama que te ajude a fazer isso?
+
+Fluxo no PowerPoint? Fluxograma, Diagrama de Atividades, BPMN?
 
 
 ***
