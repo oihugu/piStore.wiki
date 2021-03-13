@@ -12,46 +12,6 @@ Além disso, o nosso plano de assinatura πStore++ possui os recursos de present
 
 ***
 
-## Modelo de Negócio
-
-1- Comprador
-- criar/alterar cadastro
-- procurar produtos
-- comprar produtos
-- adicionar método de pagamento
-
-
-2- Vendedor
-- criar/alterar cadastro
-- anunciar um produto
-- verificar saldo
-- adicionar método de retirada
-
-3- Funcionário de Marketing
-
-
-
-2) Definir as fronteiras do negócio a ser modelado.
-
-Definir quem e o quê pode ter interação com o negócio
-
-- Consumidor, Empresa terceira que vende o jogo 
-
-3) Liste as atividades de negócio
-
-Faça uma lista das atividades de negócio que cada elemento participa
-4) Identifique as informações de entrada e saída de cada atividade de negócio
-
-Faça um modelo que represente o Fluxo das Atividades de Negócio entre os envolvidos
-
-Você conhece algum diagrama que te ajude a fazer isso?
-
-Fluxo no PowerPoint? Fluxograma, Diagrama de Atividades, BPMN?
-
-
-***
-
-
 ## Equipe
 
 ***
@@ -76,3 +36,43 @@ Fluxo no PowerPoint? Fluxograma, Diagrama de Atividades, BPMN?
 > Durante o tempo livre gosto principalmente de jogos online e leitura.
 
 ***
+
+## Modelo de Negócio
+
+1- Comprador
+- criar/alterar cadastro
+- procurar produtos
+- comprar produtos
+- adicionar método de pagamento
+- solicitar suporte no chat
+
+2- Vendedor
+- criar/alterar cadastro
+- anunciar um produto
+- verificar saldo
+- adicionar método de retirada
+
+3- Funcionário de Marketing
+- cadastrar promoções e cupons
+- engajar os anúncios dos usuários πStore++
+
+4- Funcionário de Suporte
+- reportar bugs
+- responder o chat de suporte
+
+5- Funcionário de TI
+- resolver bugs
+
+
+4) Identifique as informações de entrada e saída de cada atividade de negócio
+
+Faça um modelo que represente o Fluxo das Atividades de Negócio entre os envolvidos
+
+Você conhece algum diagrama que te ajude a fazer isso?
+
+Fluxo no PowerPoint? Fluxograma, Diagrama de Atividades, BPMN?
+
+
+***
+
+
