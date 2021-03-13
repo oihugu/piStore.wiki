@@ -1,8 +1,10 @@
 ## Contexto
 
-Em 2020, o mundo virou de ponta cabeça com a chegada da pandemia no mundo todo, e com isso, o aumento de consumidores de jogos digitais cresceu exponencialmente por conta da necessidade do entretenimento durante a quarentena.
+No ano de 2016, houve uma mudança na Diretoria da empresa, na qual trouxe mudanças e ideias inovadoras para a πStore, tendo como principal a facilitação do anúncio de jogos independentes na plataforma.
 
-Nossa plataforma teve um grande aumento de usuários durante o mês de Abril do ano de 2020, o que fez nós contratarmos mais funcionários e aumentar a receita da empresa.
+Já em 2020, o mundo virou de ponta cabeça com a chegada da pandemia no mundo todo, e com isso, o aumento do mercado de jogos digitais cresceu exponencialmente por conta da necessidade do entretenimento durante a quarentena.
+
+Nossa plataforma teve um grande aumento de número de usuários durante o mês de Abril do ano de 2020 até os dias atuais, o que fez a nossa receita aumentar em 37,8% e, com isso, ampliando os negócios e gerando novos empregos.
 
 ## Modelo de Negócio
 
