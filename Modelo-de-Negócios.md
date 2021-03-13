@@ -33,15 +33,6 @@ Nossa plataforma teve um grande aumento de número de usuários durante o mês d
 - Resolver bugs
 
 
-4) Identifique as informações de entrada e saída de cada atividade de negócio
-
-Faça um modelo que represente o Fluxo das Atividades de Negócio entre os envolvidos
-
-Você conhece algum diagrama que te ajude a fazer isso?
-
-Fluxo no PowerPoint? Fluxograma, Diagrama de Atividades, BPMN?
-
-
 ***
 ![](https://i.imgur.com/GNZcEXC.png)
 
