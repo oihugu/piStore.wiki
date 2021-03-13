@@ -1,3 +1,5 @@
+## Contexto 
+
 ## Modelo de Negócio
 
 1- Comprador
