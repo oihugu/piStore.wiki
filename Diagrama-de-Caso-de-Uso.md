@@ -12,3 +12,6 @@ Marketing - Efetuar login, Cadastrar promoções e cadastrar cupons de desconto;
 
 
 ![](https://i.imgur.com/b2kYdZi.png)
+
+
+![](https://i.imgur.com/Q2BDtFY.png)
