@@ -8,3 +8,5 @@ Vendedor - Efetuar login, Adicionar anúncio ao marketplace, Verificar saldo da 
 
 
 ![](https://i.imgur.com/b2kYdZi.png)
+![](https://i.imgur.com/Q2BDtFY.png)
+
