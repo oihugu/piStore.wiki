@@ -1,6 +1,6 @@
 ## Atores
 
-Cliente - Efetuar Login, Pesquisar catálogo de livros, Adicionar livros ao carrinho, Finalizar compra, Criar conta, Visualizar histórico de pedidos e solicitar cancelamento do pedido;
+Cliente - Efetuar Login, Procurar jogos no catálogo, Adicionar jogos ao carrinho, Finalizar compra, Adicionar método de pagamento, Realizar cadastro, Solicitar suporte e Solicitar cancelamento/reembolso;
 
 Estoquista - Efetuar login, Verificar estoque, Cadastrar novos produtos e Adicionar/gerar mais keys de livros;
 
