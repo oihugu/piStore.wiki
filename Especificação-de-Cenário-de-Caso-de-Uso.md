@@ -161,41 +161,41 @@
 * Identificador do caso de uso: CU0003
 * Aluno: Felipe Jimenez Clauzet
 
-Caso de uso - CU0004 - Registro de usuários
+##Caso de uso - CU0004 - Registro de usuários
 
-Fluxo principal 
+###Fluxo principal 
 
 1. O usuário entra no site da plataforma.
 2. O usuário acessa a opção de criar uma conta.
 3. O usuário insere os dados necessários para a criação da conta.
 4. O usuário recebe um link de validação no seu e-mail.
-4. O sistema apenas valida a criação de conta caso o usuário acesse o link.
+5. O sistema apenas valida a criação de conta caso o usuário acesse o link.
 
-Fluxos Alternativos
+###Fluxos Alternativos
 
 1. O e-mail do cliente já foi utilizado
 
-	i. O sistema informa que o e-mail já foi utilizado.
-	ii. O sistema mostra uma opção para recuperar a conta para aquele e-mail.
-	iii. O cliente vai para a janela de recuperação de conta.
-	iv. O sistema pede para o cliente confirmar o e-mail.
-	v. O sistema envia os dados para o e-mail enviado para o cliente.
+   i. O sistema informa que o e-mail já foi utilizado.
+   ii. O sistema mostra uma opção para recuperar a conta para aquele e-mail.
+   iii. O cliente vai para a janela de recuperação de conta.
+   iv. O sistema pede para o cliente confirmar o e-mail.
+   v. O sistema envia os dados para o e-mail enviado para o cliente.
 
 2. A senha não atende às especifiçãoes
 
-	i. O sistema informa que a senha não é valida.
-	ii. O usuário digita uma senha nova (deve atender às especificações).
-	iii. O sistema verifica novamente se a senha é valida ou não.
+   i. O sistema informa que a senha não é valida.
+   ii. O usuário digita uma senha nova (deve atender às especificações).
+   iii. O sistema verifica novamente se a senha é valida ou não.
 
 3. O nome de usuário não atende às especificações
 
-	i. O sistema informa que o nome de usuário não é valido.
-	ii. O usuário digita um nome do usuário (deve atender às especificações).
-	iii. O sistema verifica novamente se o nome de usuário é valida ou não.
+   i. O sistema informa que o nome de usuário não é valido.
+   ii. O usuário digita um nome do usuário (deve atender às especificações).
+   iii. O sistema verifica novamente se o nome de usuário é valida ou não.
 
 4. O usuário não possui cartão de crédito/débito
 
-	i. O usuário pode inserir esses dados depois pela sua página de usuário no site
+   i. O usuário pode inserir esses dados depois pela sua página de usuário no site
 
 
 
