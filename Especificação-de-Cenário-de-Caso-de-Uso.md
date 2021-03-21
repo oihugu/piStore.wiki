@@ -136,6 +136,7 @@
 3. O pedido não atinge os requisitos para o reembolso.
 
      1.	O sistema avisa ao usuário que o reembolso não pode ser efetivado nesse produto.
+     2. Retorna ao fluxo principal.
 
 4. O cliente não aceitou a confirmação por e-mail.
   
