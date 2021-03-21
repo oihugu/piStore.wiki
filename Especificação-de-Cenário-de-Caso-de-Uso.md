@@ -64,26 +64,31 @@
 4. O sistema verifica se o comprador está logado.
 5. O sistema solicita método de pagamento.
 6. O sistema valida forma de pagamento.
+6. O sistema verifica se o comprador tem cadastro de informações pessoais.
 7. O Sistema exibe comprovante de compra e libera o jogo.
 
 ### Fluxo Alternativos
 
-1. O vendedor não possui nenhum anúncio publicado
+1. O comprador não está logado na plataforma
    
-   1. O sistema mostra a página de visualização vazia com a opção de adicionar um novo anúncio.
-   2. O vendedor adiciona um anúncio
-   3. Volta para o fluxo principal
+   1. O sistema informa que é necessário realizar login.
+   2. O comprador realiza o login.
+   3. O sistema valida dados de acesso.
+   3. Volta para o fluxo principal.
 
-2. O vendedor não possui uma conta
+2. O comprador não possui uma conta na plataforma
    
-   1. O sistema redireciona o vendedor para a página de criação de conta.
-   2. O vendedor cria uma conta
-   3. Vai para o fluxo alternativo 1
+   1. O sistema informa que é necessário realizar login.
+   2. O comprador vai para a parte de registro de usuário na plataforma.
+   3. Vai para o fluxo CU-0004 - Registro.
+   3. Volta para o fluxo principal.
 
-3. Todo o estoque daquele vendedor naquele anúncio foi vendido
+3. Caso a opção de pagamento seja boleto bancário
 
-   1. O sistema não mostra o botão de remover anúncio na página do anúncio
-
+   1. O sistema verifica método de pagamento.
+   2. Se o comprador escolheu a opção de boleto bancário
+   3. O sistema aguarda o banco autorizar o pagamento desse boleto.
+   4. O sistema envia um comprovante de processamento da compra.
 
 
 |Retirar anúncio|Pré e Pós condições|
