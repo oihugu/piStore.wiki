@@ -53,4 +53,5 @@
 * Descrição: Tendo um vendedor na plataforma que possua um anúncio cujo o estoque não tenha sido completamente vendido que queira retirar esse anúncio da plataforma, ele entraria nesse caso de uso.
 * Regras de negócio envolvidas: RN6
 * Identificador do caso de uso: CU0001
+* Aluno: Hugo Amorim Martins
 
