@@ -212,6 +212,6 @@
 * Atores: Usuário
 * Nome: Registro de usuários
 * Descrição: Criação de conta para novos usuário, seja ele um vendendor ou um cliente, para que ele desfrute da nossa plataforma.
-* Regras de negócio envolvidas: RN1 e RN2
+* Regras de negócio envolvidas: RN1, RN2 e RN7
 * Identificador do caso de uso: CU0004
 * Aluno: Nathan Campos Ribeiro da Silva
