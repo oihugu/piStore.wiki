@@ -107,4 +107,55 @@
 * Identificador do caso de uso: CU0002
 * Aluno: Maria Laura Miranda Tenorio
 
+## Caso de uso - CU0003 - Realizar reembolso
 
+### Fluxo Principal
+1. O cliente vai para página na qual pode visualizar seus jogos comprados.
+2. O cliente seleciona qual jogo deseja reembolsar.
+3. O sistema pede uma segunda confirmação por e-mail ao usuário.
+4. O usuário confirma que deseja realizar o processo de reembolso.
+5. O sistema confirma se os requisitos para o reembolso foram atingidos.
+6. O sistema realiza o processo de reembolso ao cliente.
+
+
+### Fluxo Alternativos
+
+1. O cliente não fez login.
+
+     1.	O sistema informa que é necessário fazer login.
+     2.	O sistema redireciona o cliente a página de login.
+     3.	O cliente insere seus dados.
+     4.	O sistema valida o login.
+     5.	Retorna ao fluxo principal.
+
+2. O cliente não possui nenhum jogo.
+
+     1.	O sistema informa que não há reembolso disponível.
+     2.	O sistema mostra uma opção para redirecionar o cliente a loja.
+
+3. O pedido não atinge os requisitos para o reembolso.
+
+     1.	O sistema avisa ao usuário que o reembolso não pode ser efetivado nesse produto.
+
+4. O cliente não aceitou a confirmação por e-mail.
+  
+     1.	O sistema avisa ao usuário que a solicitação foi cancelada.
+     2.	Retorna ao fluxo principal.
+
+
+
+|Retirar anúncio|Pré e Pós condições|
+|-------------|-------|
+|Pré-Condições|	O cliente possui algum jogo elegível ao reembolso.|
+|Pós-Condições| O sistema retira o jogo da conta do cliente e seu dinheiro é reembolsado. | 
+        
+
+### Informações específicas
+
+
+* Atores: Comprador
+* Nome: Realizar reembolso
+* Descrição: Caso de uso utilizado por clientes que possuam jogos elegíveis ao reembolso e desejam conseguir seu dinheiro de volta.
+* Regras de negócio envolvidas: RN3 e RN4
+* Identificador do caso de uso: CU0003
+* Aluno: Felipe Jimenez Clauzet
