@@ -12,11 +12,11 @@
 
 ### Fluxo Principal
 1. O vendedor realiza o login na plataforma.
-1. O vendedor vai para a página na qual pode visualizar os anúncios postados por ele.
-1. O vendedor vai para a página específica do anúncio que ele quer remover.
-1. O vendedor clica no botão de remover anúncio.
-1. O sistema pede uma verificação adicional do usuário.
-1. O sistema remove o anúncio da plataforma.
+2. O vendedor vai para a página na qual pode visualizar os anúncios postados por ele.
+3. O vendedor vai para a página específica do anúncio que ele quer remover.
+4. O vendedor clica no botão de remover anúncio.
+5. O sistema pede uma verificação adicional do usuário.
+6. O sistema remove o anúncio da plataforma.
 
 
 ### Fluxo Alternativos
@@ -59,13 +59,12 @@
 ## Caso de uso - CU0002 - Finalizar compra
 
 ### Fluxo Principal
-1. O vendedor realiza o login na plataforma.
-1. O vendedor vai para a página na qual pode visualizar os anúncios postados por ele.
-1. O vendedor vai para a página específica do anúncio que ele quer remover.
-1. O vendedor clica no botão de remover anúncio.
-1. O sistema pede uma verificação adicional do usuário.
-1. O sistema remove o anúncio da plataforma.
-
+1. O comprador adiciona jogos ao carrinho.
+3. O comprador finaliza a compra.
+4. O sistema verifica se o comprador está logado.
+5. O sistema solicita método de pagamento.
+6. O sistema valida forma de pagamento.
+7. O Sistema exibe comprovante de compra e libera o jogo.
 
 ### Fluxo Alternativos
 
