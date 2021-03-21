@@ -86,16 +86,16 @@
 3. Caso a opção de pagamento seja boleto bancário
 
    1. O sistema verifica método de pagamento.
-   2. Se o comprador escolheu a opção de boleto bancário
+   2. Se o comprador escolheu a opção de boleto bancário.
    3. O sistema aguarda o banco autorizar o pagamento desse boleto.
    4. O sistema envia um comprovante de processamento da compra.
 
 
 |Retirar anúncio|Pré e Pós condições|
 |-------------|-------|
-|Pré-Condições|	O cliente possui algum anúncio publicado|
-|Pós-Condições| O anúncio que o cliente removeu não está mais listado na nossa plataforma|
-
+|Pré-Condições|	O comprador adicionou jogos ao carrinho.|
+|Pós-Condições| O sistema libera o jogo após a compra for efetuada por um cartão de crédito/débito.                        |
+|             | Caso o método de pagamento for boleto bancário, o sistema não libera o jogo até o banco autorizar a compra.|
 
 
 ### Informações específicas
