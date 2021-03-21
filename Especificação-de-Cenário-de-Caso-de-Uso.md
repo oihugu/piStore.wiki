@@ -65,7 +65,7 @@
 5. O sistema solicita método de pagamento.
 6. O sistema valida forma de pagamento.
 6. O sistema verifica se o comprador tem cadastro de informações pessoais.
-7. O Sistema exibe comprovante de compra e libera o jogo.
+7. O sistema exibe comprovante de compra e libera o jogo.
 
 ### Fluxo Alternativos
 
@@ -102,7 +102,7 @@
 
 * Atores: Comprador
 * Nome: Finalizar compra
-* Descrição: Tendo um vendedor na plataforma que possua um anúncio cujo o estoque não tenha sido completamente vendido que queira retirar esse anúncio da plataforma, ele entraria nesse caso de uso.
+* Descrição: Um comprador interessado em efetuar a compra de jogos na nossa loja online, passaria por todo esse processo de caso de uso especificado acima.
 * Regras de negócio envolvidas: RN7
 * Identificador do caso de uso: CU0002
 * Aluno: Maria Laura Miranda Tenorio
