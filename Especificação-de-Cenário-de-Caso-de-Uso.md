@@ -7,7 +7,7 @@
 * RN5. Quando o vendedor cria um anúncio de um jogo de outra plataforma ele deverá deixar as _keys_ dos produtos no nosso site.
 * RN6. Um anúncio só pode ser removido pelo vendedor que o criou.
 
-## Caso de uso - CU0001 -Retirar anúncio
+## Caso de uso - CU0001 - Retirar anúncio
 
 ### Fluxo Principal
 1. O vendedor realiza o login na plataforma.
@@ -55,7 +55,7 @@
 * Identificador do caso de uso: CU0001
 * Aluno: Hugo Amorim Martins
 
-## Caso de uso - CU0002 -Finalizar compra
+## Caso de uso - CU0002 - Finalizar compra
 
 ### Fluxo Principal
 1. O vendedor realiza o login na plataforma.
@@ -96,11 +96,11 @@
 ### Informações específicas
 
 
-* Atores: Vendedor
-* Nome: Retirar anúncio
+* Atores: Comprador
+* Nome: Finalizar compra
 * Descrição: Tendo um vendedor na plataforma que possua um anúncio cujo o estoque não tenha sido completamente vendido que queira retirar esse anúncio da plataforma, ele entraria nesse caso de uso.
 * Regras de negócio envolvidas: RN6
-* Identificador do caso de uso: CU0001
-* Aluno: Hugo Amorim Martins
+* Identificador do caso de uso: CU0002
+* Aluno: Maria Laura Miranda Tenorio
 
 
