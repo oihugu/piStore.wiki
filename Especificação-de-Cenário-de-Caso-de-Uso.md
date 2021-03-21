@@ -6,7 +6,7 @@
 * RN4. O reembolso de jogos dentro da nossa plataforma só poderão ser feitos se o usuário jogou o jogo por menos de uma hora e se estiver dentro do prazo de 1 dia.
 * RN5. Quando o vendedor cria um anúncio de um jogo de outra plataforma ele deverá deixar as _keys_ dos produtos no nosso site.
 * RN6. Um anúncio só pode ser removido pelo vendedor que o criou.
-* RN7. Cliente precisa estar logado para realizar uma compra
+* RN7. Cliente/vendedor precisa estar logado para realizar uma compra/venda.
 
 ## Caso de uso - CU0001 - Retirar anúncio
 
