@@ -80,7 +80,7 @@
    
    1. O sistema informa que é necessário realizar login.
    2. O comprador vai para a parte de registro de usuário na plataforma.
-   3. Vai para o fluxo CU-0004 - Registro.
+   3. Vai para o fluxo CU0004 - Registro.
    3. Volta para o fluxo principal.
 
 3. Caso a opção de pagamento seja boleto bancário
