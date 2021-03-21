@@ -94,8 +94,7 @@
 |Retirar anúncio|Pré e Pós condições|
 |-------------|-------|
 |Pré-Condições|	O comprador adicionou jogos ao carrinho.|
-|Pós-Condições| O sistema libera o jogo após a compra for efetuada por um cartão de crédito/débito. 
-Caso o método de pagamento for boleto bancário, o sistema não libera o jogo até o banco autorizar a compra. |
+|Pós-Condições| O sistema libera o jogo após a compra for efetuada por um cartão de crédito/débito. | Caso o método de pagamento for boleto bancário, o sistema não libera o jogo até o banco autorizar a compra. |
 
 
 ### Informações específicas
