@@ -37,10 +37,7 @@ Além disso, o nosso plano de assinatura πStore++ possui os recursos de present
 
 ***
 
-#Vídeo Apresentação
+## Vídeo Apresentação
 
-<iframe width="560" height="315"
-src="https://www.youtube.com/watch?v=1H_bayVIB30" 
-frameborder="0" 
-allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" 
-allowfullscreen></iframe>
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/1H_bayVIB30/0.jpg)](http://www.youtube.com/watch?v=1H_bayVIB30)
+
