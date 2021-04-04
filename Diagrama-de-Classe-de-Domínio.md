@@ -9,29 +9,27 @@
 |Gênero| Gênero do comprador|
 |Data de nascimento| Data de nascimento do comprador|
 |Endereço de cobrança| Endereço de cobrança do comprador|
-|Método de pagamento| Método de pagamento do comprador|
-
----
-
-**Pedido**
-|Campos | Descrição|
-|-------------|-------|
-|Nome|	Nome do comprador|
-|Gênero| Gênero do comprador|
-|Data de nascimento| Data de nascimento do comprador|
-|Endereço de cobrança| Endereço de cobrança do comprador|
-|Método de pagamento| Método de pagamento do comprador|
+|Método de pagamento| Método de pagamento preferencial do comprador|
 
 ---
 
 **Vendedor**
 |Campos | Descrição|
 |-------------|-------|
-|Nome|	Nome do comprador|
-|Gênero| Gênero do comprador|
-|Data de nascimento| Data de nascimento do comprador|
-|Endereço de cobrança| Endereço de cobrança do comprador|
-|Método de pagamento| Método de pagamento do comprador|
+|Nome|	Nome do vendedor|
+|CPF| CPF do vendedor|
+|Genero| Genero do vendedor|
+|Data de nascimento| Data de nascimento do vendedor|
+|Endereço de cobrança| Endereço de cobrança do vendedor|
+|Método de pagamento| Método de pagamento prefencial do vendedor|
+
+---
+
+**Pedido**
+|Campos | Descrição|
+|-------------|-------|
+|Data| Data do pedido |
+|Status| Status do pedido|
 
 ---
 
