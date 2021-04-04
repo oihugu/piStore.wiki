@@ -21,6 +21,8 @@ Pedido
 |Endereço de cobrança| Endereço de cobrança do comprador|
 |Método de pagamento| Método de pagamento do comprador|
 
+---
+
 Vendedor
 |Campos | Descrição|
 |-------------|-------|
@@ -29,6 +31,8 @@ Vendedor
 |Data de nascimento| Data de nascimento do comprador|
 |Endereço de cobrança| Endereço de cobrança do comprador|
 |Método de pagamento| Método de pagamento do comprador|
+
+---
 
 Cupom de Desconto
 |Campos | Descrição|
@@ -39,6 +43,8 @@ Cupom de Desconto
 |Endereço de cobrança| Endereço de cobrança do comprador|
 |Método de pagamento| Método de pagamento do comprador|
 
+---
+
 Jogo
 |Campos | Descrição|
 |-------------|-------|
@@ -48,6 +54,8 @@ Jogo
 |Endereço de cobrança| Endereço de cobrança do comprador|
 |Método de pagamento| Método de pagamento do comprador|
 
+---
+
 Promoção
 |Campos | Descrição|
 |-------------|-------|
@@ -56,6 +64,8 @@ Promoção
 |Data de nascimento| Data de nascimento do comprador|
 |Endereço de cobrança| Endereço de cobrança do comprador|
 |Método de pagamento| Método de pagamento do comprador|
+
+---
 
 Billing
 |Campos | Descrição|
