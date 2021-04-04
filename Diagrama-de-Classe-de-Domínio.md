@@ -10,7 +10,7 @@ Comprador
 |Endereço de cobrança| Endereço de cobrança do comprador|
 |Método de pagamento| Método de pagamento do comprador|
 
-Comprador
+Pedido
 |Campos | Descrição|
 |-------------|-------|
 |Nome|	Nome do comprador|
@@ -19,7 +19,7 @@ Comprador
 |Endereço de cobrança| Endereço de cobrança do comprador|
 |Método de pagamento| Método de pagamento do comprador|
 
-Comprador
+Vendedor
 |Campos | Descrição|
 |-------------|-------|
 |Nome|	Nome do comprador|
@@ -28,7 +28,7 @@ Comprador
 |Endereço de cobrança| Endereço de cobrança do comprador|
 |Método de pagamento| Método de pagamento do comprador|
 
-Comprador
+Cupom de Desconto
 |Campos | Descrição|
 |-------------|-------|
 |Nome|	Nome do comprador|
@@ -37,7 +37,7 @@ Comprador
 |Endereço de cobrança| Endereço de cobrança do comprador|
 |Método de pagamento| Método de pagamento do comprador|
 
-Comprador
+Jogo
 |Campos | Descrição|
 |-------------|-------|
 |Nome|	Nome do comprador|
@@ -46,7 +46,7 @@ Comprador
 |Endereço de cobrança| Endereço de cobrança do comprador|
 |Método de pagamento| Método de pagamento do comprador|
 
-Comprador
+Promoção
 |Campos | Descrição|
 |-------------|-------|
 |Nome|	Nome do comprador|
@@ -55,7 +55,7 @@ Comprador
 |Endereço de cobrança| Endereço de cobrança do comprador|
 |Método de pagamento| Método de pagamento do comprador|
 
-Comprador
+Billing
 |Campos | Descrição|
 |-------------|-------|
 |Nome|	Nome do comprador|
