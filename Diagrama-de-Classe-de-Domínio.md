@@ -55,19 +55,19 @@
 **Promoção**
 |Campos | Descrição|
 |-------------|-------|
-|Nome|	Nome do comprador|
-|Gênero| Gênero do comprador|
-|Data de nascimento| Data de nascimento do comprador|
-|Endereço de cobrança| Endereço de cobrança do comprador|
-|Método de pagamento| Método de pagamento do comprador|
+|Tipo de promoção| Porcentagem, Frete e Cash em relação ao jogo|
+|Valor| Valor da promoção|
+
 
 ---
 
 **Billing**
 |Campos | Descrição|
 |-------------|-------|
-|Nome|	Nome do comprador|
-|Gênero| Gênero do comprador|
-|Data de nascimento| Data de nascimento do comprador|
-|Endereço de cobrança| Endereço de cobrança do comprador|
-|Método de pagamento| Método de pagamento do comprador|
+|Tipo|	Método de pagamento escolhido |
+|Número do cartão| Números na frente do cartão|
+|Validade do cartão| Data de validade do cartão|
+|CVV do Cartão| Código de segurança do cartão|
+|Código boleto| Código de barras do boleto|
+|Chave do PIX| CPF, email, telefone ou chave aleatória|
+|Data de compra| Data em que a compra foi realizada|
