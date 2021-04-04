@@ -29,7 +29,7 @@
 |Campos | Descrição|
 |-------------|-------|
 |Data| Data do pedido |
-|Status| Status do pedido|
+|Status| Status do pedido: Aprovado, Cancelado, Entregue|
 
 ---
 
