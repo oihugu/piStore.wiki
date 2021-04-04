@@ -1,7 +1,7 @@
 ## Diagrama de Classe de Domínio
 
 
-*Comprador*
+**Comprador**
 |Campos | Descrição|
 |-------------|-------|
 |Nome|	Nome do comprador|
@@ -12,7 +12,7 @@
 
 ---
 
-Pedido
+**Pedido**
 |Campos | Descrição|
 |-------------|-------|
 |Nome|	Nome do comprador|
@@ -23,7 +23,7 @@ Pedido
 
 ---
 
-Vendedor
+**Vendedor**
 |Campos | Descrição|
 |-------------|-------|
 |Nome|	Nome do comprador|
@@ -34,7 +34,7 @@ Vendedor
 
 ---
 
-Cupom de Desconto
+**Cupom de Desconto**
 |Campos | Descrição|
 |-------------|-------|
 |Nome|	Nome do comprador|
@@ -45,7 +45,7 @@ Cupom de Desconto
 
 ---
 
-Jogo
+**Jogo**
 |Campos | Descrição|
 |-------------|-------|
 |Nome|	Nome do comprador|
@@ -56,7 +56,7 @@ Jogo
 
 ---
 
-Promoção
+**Promoção**
 |Campos | Descrição|
 |-------------|-------|
 |Nome|	Nome do comprador|
@@ -67,7 +67,7 @@ Promoção
 
 ---
 
-Billing
+**Billing**
 |Campos | Descrição|
 |-------------|-------|
 |Nome|	Nome do comprador|
