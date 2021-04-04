@@ -1,7 +1,7 @@
 ## Diagrama de Classe de Domínio
 
 
-**Comprador
+*Comprador
 |Campos | Descrição|
 |-------------|-------|
 |Nome|	Nome do comprador|
