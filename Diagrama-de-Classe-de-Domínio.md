@@ -1,6 +1,6 @@
 ## Diagrama de Classe de Domínio
 
-![](https://i.imgur.com/MeEPS9W.png)
+![https://i.imgur.com/MeEPS9W.png](https://i.imgur.com/MeEPS9W.png)
 
 **Comprador**
 |Campos | Descrição|
