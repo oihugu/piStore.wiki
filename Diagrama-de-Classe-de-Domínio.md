@@ -36,22 +36,19 @@
 **Cupom de Desconto**
 |Campos | Descrição|
 |-------------|-------|
-|Nome|	Nome do comprador|
-|Gênero| Gênero do comprador|
-|Data de nascimento| Data de nascimento do comprador|
-|Endereço de cobrança| Endereço de cobrança do comprador|
-|Método de pagamento| Método de pagamento do comprador|
+|Tipo de Desconto| Porcentagem, Frete e Cash disponível na plataforma|
+|Valor| Valor do frete ou Valor do cash disponível na plataforma|
+|Código| Porcentagem do cupom de desconto |
 
 ---
 
 **Jogo**
 |Campos | Descrição|
 |-------------|-------|
-|Nome|	Nome do comprador|
-|Gênero| Gênero do comprador|
-|Data de nascimento| Data de nascimento do comprador|
-|Endereço de cobrança| Endereço de cobrança do comprador|
-|Método de pagamento| Método de pagamento do comprador|
+|Nome|	Nome do jogo|
+|Valor| Valor do jogo|
+|Descrição| Descrição do jogo|
+
 
 ---
 
