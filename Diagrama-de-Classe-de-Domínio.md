@@ -10,6 +10,8 @@ Comprador
 |Endereço de cobrança| Endereço de cobrança do comprador|
 |Método de pagamento| Método de pagamento do comprador|
 
+---
+
 Pedido
 |Campos | Descrição|
 |-------------|-------|
