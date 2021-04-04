@@ -9,3 +9,57 @@ Comprador
 |Data de nascimento| Data de nascimento do comprador|
 |Endereço de cobrança| Endereço de cobrança do comprador|
 |Método de pagamento| Método de pagamento do comprador|
+
+Comprador
+|Campos | Descrição|
+|-------------|-------|
+|Nome|	Nome do comprador|
+|Gênero| Gênero do comprador|
+|Data de nascimento| Data de nascimento do comprador|
+|Endereço de cobrança| Endereço de cobrança do comprador|
+|Método de pagamento| Método de pagamento do comprador|
+
+Comprador
+|Campos | Descrição|
+|-------------|-------|
+|Nome|	Nome do comprador|
+|Gênero| Gênero do comprador|
+|Data de nascimento| Data de nascimento do comprador|
+|Endereço de cobrança| Endereço de cobrança do comprador|
+|Método de pagamento| Método de pagamento do comprador|
+
+Comprador
+|Campos | Descrição|
+|-------------|-------|
+|Nome|	Nome do comprador|
+|Gênero| Gênero do comprador|
+|Data de nascimento| Data de nascimento do comprador|
+|Endereço de cobrança| Endereço de cobrança do comprador|
+|Método de pagamento| Método de pagamento do comprador|
+
+Comprador
+|Campos | Descrição|
+|-------------|-------|
+|Nome|	Nome do comprador|
+|Gênero| Gênero do comprador|
+|Data de nascimento| Data de nascimento do comprador|
+|Endereço de cobrança| Endereço de cobrança do comprador|
+|Método de pagamento| Método de pagamento do comprador|
+
+Comprador
+|Campos | Descrição|
+|-------------|-------|
+|Nome|	Nome do comprador|
+|Gênero| Gênero do comprador|
+|Data de nascimento| Data de nascimento do comprador|
+|Endereço de cobrança| Endereço de cobrança do comprador|
+|Método de pagamento| Método de pagamento do comprador|
+
+Comprador
+|Campos | Descrição|
+|-------------|-------|
+|Nome|	Nome do comprador|
+|Gênero| Gênero do comprador|
+|Data de nascimento| Data de nascimento do comprador|
+|Endereço de cobrança| Endereço de cobrança do comprador|
+|Método de pagamento| Método de pagamento do comprador|
