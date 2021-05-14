@@ -3,4 +3,4 @@
 Autora: Maria Laura Miranda Tenorio
 TIA: 41922077
 
-![](https://scontent.fgru4-1.fna.fbcdn.net/v/t1.6435-9/185718610_811128973153977_2802196070007675883_n.jpg?_nc_cat=102&ccb=1-3&_nc_sid=730e14&_nc_ohc=TH68WLMUl_wAX_NnKMl&_nc_ht=scontent.fgru4-1.fna&oh=1077a1f9ae72856f60b5cda8ce55452d&oe=60C4B499)
+![](https://scontent.fgru4-1.fna.fbcdn.net/v/t1.6435-9/186464234_811570339776507_2819315230627512753_n.jpg?_nc_cat=104&ccb=1-3&_nc_sid=730e14&_nc_ohc=fzdBKJDy81oAX_L7mnB&_nc_ht=scontent.fgru4-1.fna&oh=a7e0f2cf3255bb7987cd5e52cd64f490&oe=60C549B8)
