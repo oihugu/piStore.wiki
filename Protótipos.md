@@ -10,7 +10,7 @@ TIA: 41922077
 
 ## Remover Anúncio
 
-Autora: Hugo Amorim Martins
+Autor: Hugo Amorim Martins
 
 TIA: 41991184
 
