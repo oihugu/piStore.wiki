@@ -24,5 +24,11 @@ TIA: 41924711
 
 ![](https://i.imgur.com/VUKlZAj.png)
 
+## [Caso de uso - CU0004 - Registro de usuários]
 
+Autor: Nathan Campos Ribeiro da Silva
+
+TIA: 31962297
+
+![](https://i.imgur.com/lGhCsay.jpg)
 
