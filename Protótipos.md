@@ -30,5 +30,5 @@ Autor: Nathan Campos Ribeiro da Silva
 
 TIA: 31962297
 
-![](https://i.imgur.com/lGhCsay.jpg)
+![](https://i.imgur.com/2tfGOUG.jpg)
 
