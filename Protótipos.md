@@ -14,7 +14,13 @@ Autor: Hugo Amorim Martins
 
 TIA: 41991184
 
+![](https://i.imgur.com/R2T7Ddx.png)
+
+![](https://i.imgur.com/vhGKx0f.png)
+
 ![](https://i.imgur.com/LGPgg9v.png)
+
+![](https://i.imgur.com/HZa81Bc.png)
 
 ## [Caso de uso - CU0003 - Realizar Reembolso]
 
