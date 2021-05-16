@@ -16,3 +16,13 @@ TIA: 41991184
 
 ![](https://i.imgur.com/LGPgg9v.png)
 
+## [Caso de uso - CU0003 - Realizar Reembolso]
+
+Autor: Felipe Jimenez Clauzet
+
+TIA: 41924711
+
+![](https://imgur.com/a/hMqytHQ)
+
+
+
