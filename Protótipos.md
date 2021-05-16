@@ -3,4 +3,4 @@
 Autora: Maria Laura Miranda Tenorio
 TIA: 41922077
 
-![](https://prnt.sc/130abpl)
+![](https://i.imgur.com/Ut7CyPk_d.webp?maxwidth=760&fidelity=grand)
