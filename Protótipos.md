@@ -22,7 +22,7 @@ Autor: Felipe Jimenez Clauzet
 
 TIA: 41924711
 
-![](https://imgur.com/a/hMqytHQ.png)
+![](https://i.imgur.com/VUKlZAj.png)
 
 
 
