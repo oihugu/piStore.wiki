@@ -60,12 +60,8 @@
 
 ### Fluxo Principal
 1. O comprador adiciona jogos ao carrinho.
-3. O comprador finaliza a compra.
-4. O sistema verifica se o comprador está logado.
-5. O sistema solicita método de pagamento.
-6. O sistema valida forma de pagamento.
-6. O sistema verifica se o comprador tem cadastro de informações pessoais.
-7. O sistema exibe comprovante de compra e libera o jogo.
+2. O comprador finaliza a compra.
+3. O sistema exibe comprovante de compra e libera o jogo.
 
 ### Fluxo Alternativos
 
