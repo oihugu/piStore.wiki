@@ -61,7 +61,7 @@
 ### Fluxo Principal
 1. O comprador adiciona jogos ao carrinho.
 2. O comprador finaliza a compra.
-3. O sistema exibe comprovante de compra e libera o jogo.
+3. O sistema exibe comprovante de compra.
 
 ### Fluxo Alternativos
 
