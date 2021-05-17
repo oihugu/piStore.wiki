@@ -34,6 +34,7 @@ TIA: 41924711
 
 ![](https://i.imgur.com/3kwrMZf.png)
 ![](https://i.imgur.com/VUKlZAj.png)
+![](https://i.imgur.com/Tw4rOYx.png)
 
 ## [Caso de uso - CU0004 - Registro de usuários]
 
