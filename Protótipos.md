@@ -6,7 +6,7 @@ TIA: 41922077
 
 ![](https://i.imgur.com/qFb48K1.png)
 
-![](https://i.imgur.com/Ut7CyPk_d.webp?maxwidth=760&fidelity=grand)
+![](https://i.imgur.com/VNfNXLj.png)
 
 ![](https://i.imgur.com/FgWcspE.png)
 
