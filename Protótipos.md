@@ -8,6 +8,8 @@ TIA: 41922077
 
 ![](https://i.imgur.com/Ut7CyPk_d.webp?maxwidth=760&fidelity=grand)
 
+![](https://i.imgur.com/FgWcspE.png)
+
 --------
 
 ## [Caso de uso - CU0001 - Retirar anúncio](https://github.com/oihugu/piStore/wiki/Especifica%C3%A7%C3%A3o-de-Cen%C3%A1rio-de-Caso-de-Uso#caso-de-uso---cu0001---retirar-an%C3%BAncio)
