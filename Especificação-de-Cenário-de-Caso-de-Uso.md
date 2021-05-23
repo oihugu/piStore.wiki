@@ -59,9 +59,10 @@
 ## Caso de uso - CU0002 - Finalizar compra
 
 ### Fluxo Principal
-1. O comprador adiciona jogos ao carrinho.
-2. O comprador finaliza a compra.
-3. O sistema exibe comprovante de compra.
+1. O comprador se loga na plataforma.
+2. O comprador adiciona jogos ao carrinho.
+3. O comprador finaliza a compra.
+4. O sistema exibe comprovante de compra.
 
 ### Fluxo Alternativos
 
