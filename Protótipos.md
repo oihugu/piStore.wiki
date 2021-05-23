@@ -38,7 +38,7 @@ TIA: 41924711
 ![](https://i.imgur.com/VUKlZAj.png)
 ![](https://i.imgur.com/Tw4rOYx.png)
 
-## [Caso de uso - CU0004 - Registro de usuários](https://github.com/oihugu/piStore/wiki/Especifica%C3%A7%C3%A3o-de-Cen%C3%A1rio-de-Caso-de-Uso#caso-de-uso---cu0004---retirar-an%C3%BAncio)
+## [Caso de uso - CU0004 - Registro de usuários](https://github.com/oihugu/piStore/wiki/Especificação-de-Cenário-de-Caso-de-Uso#caso-de-uso---cu0004---registro-de-usuários)
 
 Autor: Nathan Campos Ribeiro da Silva
 
