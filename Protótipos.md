@@ -4,6 +4,8 @@ Autora: Maria Laura Miranda Tenorio
 
 TIA: 41922077
 
+![](https://i.imgur.com/RB9lXIg.png)
+
 ![](https://i.imgur.com/qFb48K1.png)
 
 ![](https://i.imgur.com/DQzNfE4.png)
