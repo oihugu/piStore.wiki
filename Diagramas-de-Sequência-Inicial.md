@@ -10,6 +10,8 @@ TIA: 41922077
 
 Diagrama de sequência - Registro de usuários
 
+![](https://i.imgur.com/vK6XkiL.png)
+
 Autor: Nathan Campos Ribeiro da Silva
 
 TIA: 31962297
