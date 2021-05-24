@@ -6,6 +6,24 @@ Autora: Maria Laura Miranda Tenorio
 
 TIA: 41922077
 
+## [Caso de uso - CU0003 - Realizar Reembolso](https://github.com/oihugu/piStore/wiki/Especifica%C3%A7%C3%A3o-de-Cen%C3%A1rio-de-Caso-de-Uso#caso-de-uso---cu0003---realizar-reembolso)
+
+Autor: Felipe Jimenez Clauzet
+TIA: 41924711
+
+Passo a passo:
+
+1. Cliente vai para página na qual pode visualizar seus jogos comprados.
+2. Cliente seleciona qual jogo deseja reembolsar.
+3. Sistema envia confirmação secundaria por e-mail ao cliente.
+4. Cliente confirma que deseja realizar o processo de reembolso.
+5. Sistema confirma se os requisitos para o reembolso foram atingidos.
+6. Sistema realiza o processo de reembolso ao cliente.
+
+Diagrama de sequencia inicial: 
+![](https://i.imgur.com/ZqUytaR.png)
+
+
 ## [Caso de uso - CU0004 - Registro de usuários](https://github.com/oihugu/piStore/wiki/Especificação-de-Cenário-de-Caso-de-Uso#caso-de-uso---cu0004---registro-de-usuários)
 
 Diagrama de sequência - Registro de usuários
