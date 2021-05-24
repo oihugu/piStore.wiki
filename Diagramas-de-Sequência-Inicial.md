@@ -21,7 +21,8 @@ Passo a passo:
 5. Sistema confirma se os requisitos para o reembolso foram atingidos.
 6. Sistema realiza o processo de reembolso ao cliente.
 
-Diagrama de sequencia inicial: 
+Diagrama de sequencia inicial:
+
 ![](https://i.imgur.com/ZqUytaR.png)
 
 
