@@ -35,7 +35,7 @@ Passo a passo:
 
 Diagrama de sequencia inicial:
 
-![](https://i.imgur.com/ZqUytaR.png)
+![](https://i.imgur.com/Pli10d7.png)
 
 
 ## [Caso de uso - CU0004 - Registro de usuários](https://github.com/oihugu/piStore/wiki/Especificação-de-Cenário-de-Caso-de-Uso#caso-de-uso---cu0004---registro-de-usuários)
