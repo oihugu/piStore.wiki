@@ -108,12 +108,12 @@
 ## Caso de uso - CU0003 - Realizar reembolso
 
 ### Fluxo Principal
-1. O cliente vai para página na qual pode visualizar seus jogos comprados.
-2. O cliente seleciona qual jogo deseja reembolsar.
-3. O sistema pede uma segunda confirmação por e-mail ao usuário.
-4. O usuário confirma que deseja realizar o processo de reembolso.
-5. O sistema confirma se os requisitos para o reembolso foram atingidos.
-6. O sistema realiza o processo de reembolso ao cliente.
+1. Cliente vai para página na qual pode visualizar seus jogos comprados.
+2. Cliente seleciona qual jogo deseja reembolsar.
+3. Sistema confirma se os requisitos para o reembolso foram atingidos.
+4. Sistema envia confirmação secundaria por e-mail ao cliente.
+5. Cliente insere o codigo de confirmação secundaria e confirma o pedido de reembolso.
+6. Sistema realiza o processo de reembolso ao cliente.
 
 
 ### Fluxo Alternativos
