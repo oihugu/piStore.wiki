@@ -28,9 +28,9 @@ Passo a passo:
 
 1. Cliente vai para página na qual pode visualizar seus jogos comprados.
 2. Cliente seleciona qual jogo deseja reembolsar.
-3. Sistema envia confirmação secundaria por e-mail ao cliente.
-4. Cliente confirma que deseja realizar o processo de reembolso.
-5. Sistema confirma se os requisitos para o reembolso foram atingidos.
+3. Sistema confirma se os requisitos para o reembolso foram atingidos.
+4. Sistema envia confirmação secundaria por e-mail ao cliente.
+5. Cliente insere o codigo ve confirmação secundaria.
 6. Sistema realiza o processo de reembolso ao cliente.
 
 Diagrama de sequencia inicial:
