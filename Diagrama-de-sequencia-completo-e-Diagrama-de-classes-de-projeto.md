@@ -11,4 +11,8 @@ TIA: 41924711
 
 Diagrama de sequencia completo:
 
+![](https://i.imgur.com/0JVAfzA.png)
+
 Diagrama de classes de projeto:
+
+![](https://i.imgur.com/QWiSjUR.png)
