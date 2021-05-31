@@ -26,4 +26,4 @@ Diagrama de sequência completo:
 
 Diagrama de classes de projeto:
 
-
+![](https://i.imgur.com/nM9nnsu.png)
