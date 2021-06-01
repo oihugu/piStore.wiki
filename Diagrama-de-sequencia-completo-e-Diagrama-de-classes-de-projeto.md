@@ -41,9 +41,9 @@ TIA: 31962297
 
 Diagrama de sequência completo:
 
-![](https://i.imgur.com/.png)
+![](https://i.imgur.com/wl1UkBw.jpg)
 
 Diagrama de classes de projeto:
 
-![](https://i.imgur.com/.png)
+![](https://i.imgur.com/XbS2zxW.jpg)
 
