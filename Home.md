@@ -31,7 +31,6 @@ Além disso, o nosso plano de assinatura πStore++ possui os recursos de present
 > Gosto muito de jogos online e pretendo fazer pós em jogos digitais.
 
 **Felipe Jimenez Clauzet**
-> Já foi estagiário na empresa Splus Cloud como desenvolvedor.
 > Estudante de Ciências da Computação na Universidade Presbiteriana Mackenzie.
 > Durante o tempo livre gosto principalmente de jogos online e leitura.
 
